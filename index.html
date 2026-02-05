@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brasa Caribe 1995 | La Mejor Parrilla de Montería</title>
+    <meta name="description" content="Auténticos asados al carbón desde 1995. Cortes premium, ambiente familiar y el mejor sabor de Montería. ¡Pide ahora!">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Pro:wght@400;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER PREMIUM -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">🔥</span>
+                    <div class="logo-text">
+                        <span class="logo-name">BRASA CARIBE</span>
+                        <span class="logo-year">EST. 1995</span>
+                    </div>
+                </div>
+                
+                <nav class="nav-menu">
+                    <a href="#inicio" class="nav-link">Inicio</a>
+                    <a href="#destacados" class="nav-link">Favoritos</a>
+                    <a href="#menu" class="nav-link">Menú</a>
+                    <a href="#nosotros" class="nav-link">Nosotros</a>
+                    <a href="#contacto" class="nav-link">Contacto</a>
+                </nav>
+                
+                <button class="btn-header" onclick="openWhatsApp('Quiero reservar una mesa')">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Reservar</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">
+                    <i class="fas fa-award"></i>
+                    La Mejor Parrilla de Montería
+                </span>
+                
+                <h1 class="hero-title">
+                    El Sabor de la
+                    <span class="highlight">Tradición</span>
+                    al Carbón
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Desde 1995 sirviendo los mejores cortes con el auténtico sabor de la parrilla tradicional
+                </p>
+                
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="openWhatsApp('Quiero pedir a domicilio')">
+                        <i class="fas fa-motorcycle"></i>
+                        Pedir Domicilio
+                    </button>
+                    <button class="btn btn-outline" onclick="scrollToSection('menu')">
+                        <i class="fas fa-book-open"></i>
+                        Ver Carta
+                    </button>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">⭐ 4.8/5</span>
+                        <span class="stat-label">en Google</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-value">🔥 +28 años</span>
+                        <span class="stat-label">de experiencia</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-value">👨‍👩‍👧‍👦 Familiar</span>
+                        <span class="stat-label">ambiente acogedor</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="benefits">
+        <div class="container">
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-fire-alt"></i>
+                    </div>
+                    <h3>Parrilla al Carbón</h3>
+                    <p>Sabor ahumado auténtico con cocción lenta tradicional</p>
+                </div>
+                
+                <div class="benefit-card featured">
+                    <div class="benefit-icon">
+                        <i class="fas fa-drumstick-bite"></i>
+                    </div>
+                    <h3>Cortes Premium</h3>
+                    <p>Carne seleccionada de las mejores ganaderías</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Entrega Rápida</h3>
+                    <p>Tu pedido llega caliente y listo para disfrutar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLATOS DESTACADOS -->
+    <section id="destacados" class="featured">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Lo Más Pedido</span>
+                <h2 class="section-title">Favoritos de la Casa</h2>
+                <p class="section-description">Los platos que han conquistado a Montería por casi tres décadas</p>
+            </div>
+            
+            <div class="dishes-grid">
+                <div class="dish-card">
+                    <div class="dish-image" style="background-image: url('https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?auto=format&fit=crop&w=800&q=80')">
+                        <span class="dish-badge bestseller">⭐ Más Vendido</span>
+                    </div>
+                    <div class="dish-info">
+                        <h3>Punta de Anca</h3>
+                        <p>350g de jugosidad pura con patacón y ensalada fresca</p>
+                        <div class="dish-footer">
+                            <span class="dish-price">$38.000</span>
+                            <button class="btn-add" onclick="addToOrder('Punta de Anca')">
+                                Añadir <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dish-card">
+                    <div class="dish-image" style="background-image: url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80')">
+                        <span class="dish-badge special">🔥 Especial</span>
+                    </div>
+                    <div class="dish-info">
+                        <h3>Costillas BBQ</h3>
+                        <p>Tiernas costillas con salsa BBQ artesanal de la casa</p>
+                        <div class="dish-footer">
+                            <span class="dish-price">$32.000</span>
+                            <button class="btn-add" onclick="addToOrder('Costillas BBQ')">
+                                Añadir <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dish-card">
+                    <div class="dish-image" style="background-image: url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80')">
+                        <span class="dish-badge share">👥 Para Compartir</span>
+                    </div>
+                    <div class="dish-info">
+                        <h3>Picada Brasa</h3>
+                        <p>Mix de carnes, chorizo premium y chicharrón crocante</p>
+                        <div class="dish-footer">
+                            <span class="dish-price">$65.000</span>
+                            <button class="btn-add" onclick="addToOrder('Picada Brasa')">
+                                Añadir <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENÚ COMPLETO -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nuestra Carta</span>
+                <h2 class="section-title">Menú Completo</h2>
+            </div>
+            
+            <div class="menu-tabs">
+                <button class="tab-btn active" onclick="switchTab(event, 'carnes')">
+                    <i class="fas fa-meat"></i> Carnes
+                </button>
+                <button class="tab-btn" onclick="switchTab(event, 'mar')">
+                    <i class="fas fa-fish"></i> Del Mar
+                </button>
+                <button class="tab-btn" onclick="switchTab(event, 'bebidas')">
+                    <i class="fas fa-glass-water"></i> Bebidas
+                </button>
+            </div>
+
+            <div class="menu-content">
+                <div id="carnes" class="tab-content active">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Churrasco 300g</h4>
+                            <p>Corte mariposa a la brasa con chimichurri</p>
+                        </div>
+                        <span class="menu-price">$35.000</span>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Baby Beef</h4>
+                            <p>Corazón de lomo tierno al punto perfecto</p>
+                        </div>
+                        <span class="menu-price">$36.000</span>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Sobrebarriga a la Brasa</h4>
+                            <p>Cocción lenta hasta textura perfecta</p>
+                        </div>
+                        <span class="menu-price">$34.000</span>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Lomo de Cerdo</h4>
+                            <p>Marinado 24 horas en especias secretas</p>
+                        </div>
+                        <span class="menu-price">$33.000</span>
+                    </div>
+                </div>
+                
+                <div id="mar" class="tab-content">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Cazuela de Mariscos</h4>
+                            <p>Especialidad cremosa con frutos del mar frescos</p>
+                        </div>
+                        <span class="menu-price">$42.000</span>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Mojarra Frita</h4>
+                            <p>Pescado entero crujiente con patacón</p>
+                        </div>
+                        <span class="menu-price">$38.000</span>
+                    </div>
+                </div>
+
+                <div id="bebidas" class="tab-content">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Limonada de Coco</h4>
+                            <p>Refrescante bebida cremosa típica</p>
+                        </div>
+                        <span class="menu-price">$12.000</span>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4>Jugo Natural</h4>
+                            <p>Frutas frescas de temporada</p>
+                        </div>
+                        <span class="menu-price">$8.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-img-main"></div>
+                    <div class="about-badge">
+                        <span class="badge-text">DESDE</span>
+                        <span class="badge-year">1995</span>
+                    </div>
+                </div>
+                
+                <div class="about-content">
+                    <span class="section-tag">Nuestra Historia</span>
+                    <h2>28 Años Encendiendo el Fogón</h2>
+                    <p>
+                        Nacimos en 1995 con un sueño: traer el mejor sabor de la parrilla tradicional a Montería. 
+                        Hoy, casi tres décadas después, seguimos usando la misma pasión y las mismas recetas 
+                        familiares que nos han mantenido como la parrilla favorita de la región.
+                    </p>
+                    <p>
+                        Cada corte es seleccionado personalmente, cada salsa preparada a mano, y cada plato 
+                        servido con el orgullo de quien sabe que está ofreciendo lo mejor.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Recetas familiares tradicionales</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Carbón de alta calidad</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Ingredientes locales frescos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonios</span>
+                <h2 class="section-title">Lo Que Dicen Nuestros Clientes</h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"La Punta de Anca es de otro planeta. Llevo 5 años viniendo y nunca decepciona. El servicio es impecable."</p>
+                    <div class="author">
+                        <div class="author-avatar">JP</div>
+                        <div class="author-info">
+                            <strong>Juan Pablo R.</strong>
+                            <span>Google Reviews</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Celebramos todos los cumpleaños familiares aquí. Las costillas BBQ son espectaculares y la atención siempre perfecta."</p>
+                    <div class="author">
+                        <div class="author-avatar">ML</div>
+                        <div class="author-info">
+                            <strong>Marta Lucía G.</strong>
+                            <span>Google Reviews</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"La mejor parrilla de Montería sin duda. El sabor del carbón es único. Pedimos domicilio cada semana."</p>
+                    <div class="author">
+                        <div class="author-avatar">CF</div>
+                        <div class="author-info">
+                            <strong>Carlos Fernández</strong>
+                            <span>Google Reviews</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag light">Visítanos</span>
+                    <h2>Estamos Listos Para Servirte</h2>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Dirección</strong>
+                                <p>Calle 41 No 15d - 35, Portal de la Candelaria<br>Montería, Córdoba</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Horario</strong>
+                                <p>Todos los días: 11:30 AM - 10:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <p>+57 314 600 1217</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-cta" onclick="openWhatsApp('Quiero hacer una reserva')">
+                        <i class="fab fa-whatsapp"></i>
+                        Reservar o Pedir Ahora
+                    </button>
+                </div>
+                
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!4v1770268713054!6m8!1m7!1sOKpX12uzaK4OlbOaYjIP4Q!2m2!1d8.755419341210073!2d-75.86918523439822!3f90!4f0!5f0.7820865974627469" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; border-radius: 20px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🔥</span>
+                        <span>Brasa Caribe 1995</span>
+                    </div>
+                    <p>El sabor de la tradición desde 1995</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div>
+                        <h4>Navegación</h4>
+                        <a href="#inicio">Inicio</a>
+                        <a href="#destacados">Favoritos</a>
+                        <a href="#menu">Menú</a>
+                        <a href="#nosotros">Nosotros</a>
+                    </div>
+                    
+                    <div>
+                        <h4>Síguenos</h4>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Brasa Caribe 1995. Montería, Córdoba. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOTANTE -->
+    <div class="whatsapp-float" onclick="openWhatsApp('Hola, quiero información')">
+        <i class="fab fa-whatsapp"></i>
+        <div class="whatsapp-pulse"></div>
+    </div>
+
+    <script src="Script.js"></script>
+</body>
+</html>
